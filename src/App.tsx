@@ -1,5 +1,4 @@
 import { useThemeConfig, useThemeConfigStore } from '@/lib/hooks/useThemeConfig';
-import { getEnv } from '@/lib/utils/config';
 import { GoogleOAuthProvider } from "@react-oauth/google";
 import { PropsWithChildren, useEffect } from 'react';
 import './assets/css/global.css';
@@ -8,7 +7,7 @@ import { toggleAnimation, toggleLayout, toggleLocale, toggleMenu, toggleNavbar, 
 function App({ children }: PropsWithChildren) {
   const themeConfig = useThemeConfigStore()
   const sidebar = useThemeConfig((state) => state.sidebar)
-  const clientId = getEnv('VITE_GOOGLE_WEB_CLIENT_ID') || '';
+  const clientId = import.meta.env.VITE_GOOGLE_WEB_CLIENT_ID;
   useEffect(() => {
     toggleTheme(localStorage.getItem('theme') || themeConfig.theme)
     toggleMenu(localStorage.getItem('menu') || themeConfig.menu)

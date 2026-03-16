@@ -1,16 +1,15 @@
 import { privateHookStore } from '@/lib/utils/hookStore'
-import { getEnv } from '@/lib/utils/config'
 import axios, { AxiosError, InternalAxiosRequestConfig } from 'axios'
 import Cookies from 'js-cookie'
 import { toast } from 'react-toastify'
 
 const BaseUrl = {
-  PRODUCTION: getEnv('VITE_PRODUCTION_URL'),
-  STAGING: getEnv('VITE_STAGING_URL'),
-  DEVELOPMENT: getEnv('VITE_DEVELOPMENT_URL'),
+  PRODUCTION: import.meta.env.VITE_PRODUCTION_URL,
+  STAGING: import.meta.env.VITE_STAGING_URL,
+  DEVELOPMENT: import.meta.env.VITE_DEVELOPMENT_URL,
 }
 
-export const API_BASE = BaseUrl[(getEnv('VITE_ENV') as keyof typeof BaseUrl) || 'DEVELOPMENT'] || ''
+export const API_BASE = BaseUrl[(import.meta.env.VITE_ENV as keyof typeof BaseUrl) || 'DEVELOPMENT']
 
 export const axiosApi = axios.create({ baseURL: API_BASE })
 

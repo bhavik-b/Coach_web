@@ -2,7 +2,6 @@ import { ACCESS_TOKEN, COMMON_API_TIMEOUT, PAYMENT_TERMINAL_READ_CARD, PAYMENT_T
 import { setInitialStorageState } from '@/lib/utils/functions'
 import { appRoutes } from '@/lib/utils/routes'
 import { translation } from '@/lib/utils/translations'
-import { getEnv } from '@/lib/utils/config'
 import TokenManager from '@/store/TokenManager'
 import axios, { AxiosError, AxiosInstance, AxiosRequestConfig, AxiosResponse } from 'axios'
 import Cookies from 'js-cookie'
@@ -35,8 +34,7 @@ class NetworkClient {
         config.headers['Authorization'] = 'Bearer ' + token
       }
 
-      const baseUrl = getEnv('VITE_API_BASE_URL') || 'https://spalink-backend.onrender.com'
-      config.baseURL = baseUrl
+      config.baseURL = import.meta.env.VITE_API_BASE_URL || 'https://larry-charter-much-telescope.trycloudflare.com'
       return config
     })
 
@@ -74,8 +72,7 @@ class NetworkClient {
     const originalRequest = error.config
 
     if (error.response && error.response.status === 401) {
-      const baseUrl = getEnv('VITE_API_BASE_URL') || ''
-      if (`${baseUrl}${translation.STORE_AUTHORIZATION}` === error.request?.responseURL) {
+      if (`${import.meta.env.VITE_API_BASE_URL}${translation.STORE_AUTHORIZATION}` === error.request?.responseURL) {
         setInitialStorageState()
         window.location.href = appRoutes.login
         return Promise.reject(error)
@@ -145,11 +142,14 @@ class NetworkClient {
   }
 
   async refreshAccessToken(accessToken: string, timeout?: number): Promise<AxiosResponse> {
-    const baseUrl = getEnv('VITE_API_BASE_URL') || ''
-    return axios.post(`${baseUrl}auth/refresh`, { accessToken }, {
-      withCredentials: true,
-      timeout: timeout || COMMON_API_TIMEOUT,
-    })
+    return axios.post(
+      `${import.meta.env.VITE_API_BASE_URL}auth/refresh`,
+      { accessToken },
+      {
+        withCredentials: true,
+        timeout: timeout || COMMON_API_TIMEOUT,
+      },
+    )
   }
 
   async get(path: string, headers?: apiHeaders, timeout?: number, config?: AxiosRequestConfig) {

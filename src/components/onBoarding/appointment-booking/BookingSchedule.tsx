@@ -4,7 +4,6 @@ import { Loader } from '@/components/Loader'
 import CoachTestimonial from '@/components/onBoarding/right-sections/CoachTestimonial'
 import { getCoachFromResponse, getRedirectRouteForCoachState } from '@/lib/contexts/CoachBookingsContext.utils'
 import { useCoachBookings } from '@/lib/hooks/useCoachBookings.hook'
-import { getEnv } from '@/lib/utils/config'
 import { appRoutes } from '@/lib/utils/routes'
 import { CalendlyBookingResponse } from '@/types/coachAccessModule'
 import { Clock } from 'lucide-react'
@@ -13,7 +12,7 @@ import { InlineWidget, useCalendlyEventListener } from 'react-calendly'
 import { Navigate, useNavigate } from 'react-router-dom'
 
 const BookingSchedule = () => {
-  const calendlyUrl = getEnv('VITE_CALENDLY_URL') || ''
+  const calendlyUrl = import.meta.env.VITE_CALENDLY_URL
   const [isLoading, setIsLoading] = useState(true)
   const navigate = useNavigate()
   const { coach, refetch, getRedirectRoute, isLoading: isBookingsLoading } = useCoachBookings()
