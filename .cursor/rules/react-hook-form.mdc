@@ -1,0 +1,160 @@
+---
+description: React Hook Form usage — follow official RHF docs strictly + project FormField and combineRules
+globs: "**/*.{tsx,ts}"
+alwaysApply: false
+---
+
+# React Hook Form — Strict Rules
+
+**Mandatory:** Read and follow the [official React Hook Form documentation](https://react-hook-form.com/docs). The rules below are strict and must be followed.
+
+This project also uses a shared **FormField** and **form validation helper**; use them as specified.
+
+---
+
+## Official RHF rules (follow strictly)
+
+### useForm and defaultValues
+
+- **Always** provide `defaultValues` in `useForm()` for the entire form. Do not rely on per-input `defaultValue`/`defaultChecked` for initial state.
+- **Never** use `undefined` as a default value; it conflicts with controlled component defaults.
+- Use a single source of truth: all field names that will be registered must appear in `defaultValues` (or use async `defaultValues`). Required for `isDirty` and correct form state.
+
+```tsx
+// ✅ GOOD
+useForm({ defaultValues: { name: '', email: '', sessionsEnabled: true } })
+
+// ❌ BAD
+useForm({ defaultValues: { name: undefined } })
+useForm() // no defaultValues when form has named fields
+```
+
+### Validation mode
+
+- Prefer default `mode: 'onSubmit'` for validation. Use `onBlur` or `onTouched` if you need earlier feedback; avoid `onChange` unless necessary (significant performance impact).
+- Use `reValidateMode` only when you need different behavior after first submit (default `'onChange'` is fine).
+
+### useEffect and useForm return
+
+- **Do not** put the full `methods` (or entire useForm return) in a `useEffect` dependency array; it can cause infinite loops when RHF memoizes the return.
+- Put only the specific method you use, e.g. `[methods.reset]` or destructure: `const { reset } = useForm(); useEffect(() => { reset(...) }, [reset])`.
+
+```tsx
+// ❌ BAD
+useEffect(() => { methods.reset({ ... }) }, [methods])
+
+// ✅ GOOD
+useEffect(() => { methods.reset({ ... }) }, [methods.reset])
+const { reset } = useForm(); useEffect(() => { reset({ ... }) }, [reset])
+```
+
+### formState subscription
+
+- **Read/destructure** `formState` (or the properties you need) **before** render so the Proxy can subscribe. Do not access `formState.isValid` or `formState.isDirty` only inside conditionals; destructure at the top.
+- In `useEffect`, use the **entire** `formState` in the dependency array, not a nested property like `formState.errors`.
+
+```tsx
+// ❌ BAD
+return <button disabled={!formState.isDirty || !formState.isValid} />
+
+// ✅ GOOD
+const { isDirty, isValid } = formState
+return <button disabled={!isDirty || !isValid} />
+```
+
+### register and field names
+
+- Field **name** is required and must be unique (except native radio/checkbox sharing the same name).
+- Use **dot syntax** for nested/array fields: `register('items.0.name')`. Do not use bracket syntax for array form values (e.g. `test[0]firstName`).
+- Keep **static names** per input; changing the name on each render registers new inputs.
+- **Disabled** inputs yield `undefined` in form values; use `readOnly` or disable the fieldset if you need to keep the value but block editing.
+
+### Controller vs register
+
+- Use **register** for native/uncontrolled inputs.
+- Use **Controller** (or useController) for controlled components, custom components that don’t expose ref correctly, or when you need to drive value with `setValue`. For this project, prefer **FormField** when it supports the type so validation stays consistent.
+
+### setValue in children and isReady
+
+- If a **child** calls `setValue` (e.g. in `useEffect`), ensure the form is ready. Use `formState.isReady` before calling `setValue` in children to avoid initialization issues.
+
+### Conditional fields and shouldUnregister
+
+- With `shouldUnregister: true`, unmounted inputs are removed from form state. When conditionally rendering registered inputs, use **useWatch** (or similar) so that the component that owns the conditional render is inside the form tree and RHF can detect unmount (e.g. in its useEffect). Avoid conditional input that is driven only by local `useState` in a parent that doesn’t pass `control` into the tree that renders the input.
+
+---
+
+## Project form conventions
+
+### Form setup
+
+1. **Root**: Wrap the form in `FormProvider` and pass the result of `useForm()`.
+2. **Children**: Use `useFormContext()` (and optionally `useWatch`) in child components that need form API.
+3. **Fields**: Use the project **FormField** from `@/components/crud/commonHelper/formValidation/FormField` — do not wire native inputs to `register` directly for standard fields.
+
+```tsx
+import { FormProvider, useForm } from 'react-hook-form'
+import { FormField } from '@/components/crud/commonHelper/formValidation/FormField'
+
+function MyForm() {
+  const methods = useForm({ defaultValues: { name: '', email: '' } })
+  return (
+    <FormProvider {...methods}>
+      <form onSubmit={methods.handleSubmit(onSubmit)}>
+        <FormField name="name" label="Name" validateRule={{ required: true }} />
+        <FormField name="email" type="email" label="Email" validateRule={{ required: true }} />
+      </form>
+    </FormProvider>
+  )
+}
+```
+
+### FormField + validation (the “mix”)
+
+- **FormField** calls **combineRules** from `formValidationHelper` internally. It merges:
+  - **rules**: react-hook-form `RegisterOptions` (e.g. `min`, `max`, custom `validate`)
+  - **validateRule**: project common validation (required, validType, minLength, maxLength, optionalRequired, etc.)
+- Prefer **validateRule** for required, type (email/phone/number), and length; add **rules** only when you need extra RHF options or custom validators.
+
+```tsx
+// Required + email validation (use validateRule)
+<FormField name="email" type="email" label="Email" validateRule={{ required: true, name: 'Email' }} />
+
+// Conditional required (e.g. when a section is enabled)
+<FormField name="totalSessions" type="number" label="Total Sessions" validateRule={{ required: sessionsEnabled }} />
+
+// Optional field
+<FormField name="name" label="Name (Optional)" />
+```
+
+### FormField props (common)
+
+| Prop | Purpose |
+|------|--------|
+| `name` | Field name (required) |
+| `type` | `text`, `email`, `number`, `select`, `textarea`, `switch`, `otp`, `date`, etc. |
+| `label` | Label string or custom component |
+| `errorName` | Name used in error messages (defaults from label/name) |
+| `validateRule` | Project validation: `required`, `name`, `validType`, `minLength`, `maxLength`, `optionalRequired`, etc. |
+| `rules` | react-hook-form `RegisterOptions` merged via combineRules |
+| `options` | For `type="select"`: option list |
+| `placeholder`, `disabled`, `className`, etc. | Passed through to the input |
+
+### Conditional sections and OptionalFormField
+
+- Use **useWatch** + **setValue** from `useFormContext()` when fields depend on another field (e.g. toggle or select).
+- Use **OptionalFormField** from the same FormField module to render blocks only when a field has a given value.
+
+```tsx
+const { control, setValue } = useFormContext()
+const sessionType = useWatch({ control, name: 'sessionType', defaultValue: 'physical' })
+
+<OptionalFormField name="sessionType" value="physical">
+  <FormField name="location" label="Location" validateRule={{ required: true }} />
+</OptionalFormField>
+```
+
+### Do not
+
+- Use raw `register()` or `<Controller>` for standard inputs when **FormField** supports that type; use FormField so validation stays consistent (combineRules + common helper).
+- Bypass FormProvider (e.g. passing `control` as a prop from a parent that doesn’t use FormProvider); children that use FormField or useFormContext must be under FormProvider.

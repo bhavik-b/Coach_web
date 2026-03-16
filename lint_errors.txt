@@ -1,0 +1,23 @@
+
+> vristo-react-vite@0.0.0 lint
+> eslint . --quiet
+
+
+/home/dipendra/Motl/MoltRMS/src/commonCrud/CommonElement/CommonCrudView.tsx
+  38:5  error  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+/home/dipendra/Motl/MoltRMS/src/commonCrud/CommonElement/CommonFormElement.tsx
+  47:35  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+/home/dipendra/Motl/MoltRMS/src/commonCrud/commonCrudActions.ts
+   9:35  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+  18:44  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+  35:35  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+  41:44  error  The `Function` type accepts any function-like value.
+Prefer explicitly defining any function parameters and return type  @typescript-eslint/no-unsafe-function-type
+
+✖ 6 problems (6 errors, 0 warnings)
+

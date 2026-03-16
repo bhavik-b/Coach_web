@@ -1,0 +1,759 @@
+
+> vristo-react-vite@0.0.0 lint
+> eslint . --quiet
+
+
+/home/dipendra/Motl/MoltRMS/src/commonCrud/CommonElement/CommonCrudTable.tsx
+  18:52  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  20:47  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  31:46  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  33:49  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/commonCrud/CommonElement/CommonCrudView.tsx
+   8:56  error  Unexpected any. Specify a different type                               @typescript-eslint/no-explicit-any
+  16:57  error  Unexpected any. Specify a different type                               @typescript-eslint/no-explicit-any
+  38:3   error  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+/home/dipendra/Motl/MoltRMS/src/commonCrud/CommonElement/CommonFilter.tsx
+  14:56  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  21:42  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  28:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  86:44  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/commonCrud/CommonElement/CommonFormElement.tsx
+   6:86  error  Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+   8:56  error  Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+  31:56  error  Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+  46:21  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+/home/dipendra/Motl/MoltRMS/src/commonCrud/CommonHandler.ts
+   11:7   error  Custom hooks must be in *.hook.ts or *.hooks.ts files inside a hooks folder  no-restricted-syntax
+   11:58  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+   20:54  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+   24:36  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+   43:7   error  Custom hooks must be in *.hook.ts or *.hooks.ts files inside a hooks folder  no-restricted-syntax
+   43:64  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+   50:33  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+   65:7   error  Custom hooks must be in *.hook.ts or *.hooks.ts files inside a hooks folder  no-restricted-syntax
+   65:78  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+   69:71  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+   73:10  error  'pageParams' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+   86:40  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+   91:52  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+   96:7   error  Custom hooks must be in *.hook.ts or *.hooks.ts files inside a hooks folder  no-restricted-syntax
+   96:85  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+   98:56  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+  120:54  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+  124:7   error  Custom hooks must be in *.hook.ts or *.hooks.ts files inside a hooks folder  no-restricted-syntax
+  124:64  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/commonCrud/commonAjax.ts
+   6:48   error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  13:1    error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  16:10   error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  18:20   error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  19:28   error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  24:105  error  'successKey' is assigned a value but never used                           @typescript-eslint/no-unused-vars
+  24:129  error  'errorKey' is assigned a value but never used                             @typescript-eslint/no-unused-vars
+  55:30   error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/commonCrud/commonCrudActions.ts
+   9:43  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   9:53  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  18:48  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  18:58  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  35:43  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  35:53  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  41:48  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  41:58  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/commonCrud/commonCrudStore.ts
+   6:34  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  15:49  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/commonCrud/createCommonCrud.ts
+   5:79  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   9:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  17:14  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  62:23  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  65:23  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  68:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  68:39  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  71:27  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  71:41  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  74:24  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  77:27  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  88:34  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  90:42  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/commonHelper/ObjectModified.ts
+  17:32  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/commonHelper/ReactHookForm.ts
+  4:43  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  4:71  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/commonHelper/formValidation/CommonValidationFunction.ts
+   4:8   error  Type declarations must be in *.types.ts files inside a types folder       no-restricted-syntax
+   6:8   error  Type declarations must be in *.types.ts files inside a types folder       no-restricted-syntax
+   8:8   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  14:8   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  15:34  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  41:50  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  41:55  error  'formValues' is defined but never used                                    @typescript-eslint/no-unused-vars
+  41:67  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  43:20  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/commonHelper/formValidation/FormField.tsx
+    9:1    error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+   16:18   error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+   19:106  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+   29:191  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+   55:1    error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+   59:13   error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+   60:12   error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+   64:9    error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  115:112  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/commonHelper/formValidation/Validators.ts
+   4:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+   5:10  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  27:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  28:34  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  45:33  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/commonHelper/formValidation/formValidationHelper.ts
+   4:8    error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+   9:75   error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  13:106  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconAirplay.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconArchive.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconArrowBackward.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:69  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconArrowForward.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:67  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconArrowLeft.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconArrowWaveLeftUp.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:73  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:87  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconAt.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconAward.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconBarChart.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconBell.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconBellBing.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconBinance.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:57  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:71  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconBitcoin.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:57  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:71  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconBolt.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconBook.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconBookmark.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconBox.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconCalendar.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconCamera.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconCaretDown.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconCaretsDown.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconCashBanknotes.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconChartSquare.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconChatDot.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconChatDots.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconChatNotification.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconChecks.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconChrome.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:55  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconCircleCheck.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconClipboardText.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconClock.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconCloudDownload.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconCode.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:51  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconCoffee.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconCopy.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconCpuBolt.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconCreditCard.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconDesktop.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconDollarSign.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:63  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:77  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconDollarSignCircle.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconDownload.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconDribbble.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconDroplet.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconEdit.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconEthereum.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:59  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:73  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconEye.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconFacebook.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:73  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconFacebookCircle.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:71  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:85  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconFile.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconFolder.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconFolderMinus.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconFolderPlus.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconGallery.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconGithub.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:69  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconGlobe.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconGoogle.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:55  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:69  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconHeart.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconHelpCircle.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconHome.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconHorizontalDots.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconInbox.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconInfoCircle.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconInfoHexagon.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconInfoTriangle.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconInstagram.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconLaptop.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconLayout.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconLayoutGrid.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconLink.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:51  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconLinkedin.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:73  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconListCheck.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:61  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconLitecoin.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:59  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:73  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconLoader.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:55  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:69  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconLock.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconLockDots.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconLogin.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconLogout.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMail.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMailDot.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMapPin.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:55  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMenu.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:51  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMessage.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:57  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:71  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMessage2.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:59  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMessageDots.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMessagesDot.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:65  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMicrophoneOff.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:69  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMinus.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:53  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:67  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMinusCircle.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMoodSmile.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:61  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMoon.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:51  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:65  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconMultipleForwardRight.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:83  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconNetflix.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:57  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:71  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconNotes.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:53  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconNotesEdit.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:61  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconOpenBook.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:59  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconPaperclip.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:61  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconPencil.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconPencilPaper.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:65  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconPhone.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:53  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconPhoneCall.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconPlayCircle.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconPlus.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:51  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:65  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconPlusCircle.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:63  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconPrinter.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:57  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconRefresh.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:57  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconRestore.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:57  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:71  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconRouter.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconSafari.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:55  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconSave.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:51  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconSearch.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:55  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconSend.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:51  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconServer.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:55  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconSettings.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:59  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconShare.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:53  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconShoppingBag.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:65  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconShoppingCart.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:67  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconSolana.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:55  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:69  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconSquareCheck.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:65  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconSquareRotated.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:69  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:83  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconStar.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:51  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:65  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconSun.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:49  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconTag.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:49  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconTether.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:55  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:69  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconThumbUp.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:57  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconTrash.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:53  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconTrashLines.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:63  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconTrendingUp.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:63  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconTwitter.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:71  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconTxtFile.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:57  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconUser.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconUserPlus.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:59  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconUsers.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:53  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconUsersGroup.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:63  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconVideo.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:53  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconWheel.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:53  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconX.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:45  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+  9:59  error  'duotone' is assigned a value but never used                              @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconXCircle.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:57  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/IconZipFile.tsx
+  3:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  9:57  error  'fill' is assigned a value but never used                                 @typescript-eslint/no-unused-vars
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuApps.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuAuthentication.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuCalendar.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuCharts.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuChat.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuComponents.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuContacts.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuDashboard.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuDatatables.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuDocumentation.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuDragAndDrop.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuElements.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuFontIcons.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuForms.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuInvoice.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuMailbox.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuMore.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuNotes.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuPages.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuScrumboard.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuTables.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuTodo.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuUsers.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Icon/Menu/IconMenuWidgets.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/Layouts/Header.tsx
+   35:18  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   39:17  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   41:18  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   55:35  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  240:56  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/components/Layouts/Sidebar.tsx
+  41:17  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  43:18  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/components/core/form/OtpInput.tsx
+  3:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/ui/Button.tsx
+  23:8  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/ui/Modal.tsx
+  6:1  error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/components/ui/Select.tsx
+   4:1   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+   5:10  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+   6:21  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+   7:12  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  10:18  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  16:35  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  16:58  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  25:35  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  33:34  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  33:58  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/providers/ModuleProvider.tsx
+   4:37  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+  12:67  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+  13:36  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+  22:14  error  Custom hooks must be in *.hook.ts or *.hooks.ts files inside a hooks folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/providers/ThemeProvider.tsx
+   4:36  error  Unexpected any. Specify a different type                                     @typescript-eslint/no-explicit-any
+  24:14  error  Custom hooks must be in *.hook.ts or *.hooks.ts files inside a hooks folder  no-restricted-syntax
+
+/home/dipendra/Motl/MoltRMS/src/router/menuData.tsx
+  25:8   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  32:8   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  35:9   error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+  41:8   error  Interface declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+  43:10  error  Unexpected any. Specify a different type                                  @typescript-eslint/no-explicit-any
+
+/home/dipendra/Motl/MoltRMS/src/store/themeConfigSlice.tsx
+  6:8  error  Type declarations must be in *.types.ts files inside a types folder  no-restricted-syntax
+
+✖ 380 problems (380 errors, 0 warnings)
+
